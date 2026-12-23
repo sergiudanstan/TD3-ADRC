@@ -24,7 +24,7 @@ jobs:
         with:
           release: R2025b
       - name: Run tests/run_all_tests.m (any failing test fails the job)
-        uses: matlab-actions/run-command@bfa857648f4895aa98a446fe41c85e0788421ed5 # v3.3.0
+        uses: matlab-actions/run-command@6ae2bf9f18a9a17cac2dea4f3b7c57b15ab36fde # v3.4.1
         with:
           command: |
             addpath('tests');
